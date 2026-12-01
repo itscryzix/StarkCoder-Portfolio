@@ -1,4 +1,4 @@
-# 🚀 Stark Portfolio
+# 🚀 Stark Coder Portfolio
 
 Welcome to my portfolio! This project is a showcase of my creativity and technical skills, built with modern web technologies to create a professional and engaging user experience.
 
